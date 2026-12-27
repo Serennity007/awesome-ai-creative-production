@@ -1,0 +1,84 @@
+{
+  "repo": "awesome-ai-creative-production",
+  "title": "Awesome AI Creative Production",
+  "tagline_en": "Agentic video pipelines, code-driven film craft, open generative video/audio models and creative runtimes for 2026.",
+  "tagline_zh": "2026 年的 Agent 视频流水线、代码驱动影视工艺、开放生成式视频/音频模型与创作运行时。",
+  "updated": "2026-12-27",
+  "intro_en": [
+    "Creative production is becoming executable. Agents now write video timelines as code, render with Remotion or FFmpeg, generate shots with open models, clone formats, design games and compose music. This list maps the production stack from prompt to publishable artifact.",
+    "Star counts are a 2026-12-27 snapshot. AI-generated media needs human editorial and rights review: likeness, voice, copyrighted characters, music and stock footage have separate legal constraints. Prefer open models and code-rendered pipelines when you need reproducibility."
+  ],
+  "intro_zh": [
+    "内容生产正在变得可执行：Agent 把视频时间线写成代码，用 Remotion 或 FFmpeg 渲染，用开放模型生成镜头，复刻视频格式，设计游戏并创作音乐。本清单梳理从提示到可发布成品的生产栈。",
+    "Star 数为 2026-12-27 快照。AI 生成媒体需要人工审核版权与内容：肖像、声音、受版权保护的角色、音乐与素材各有独立约束。需要可复现时优先开放模型与代码渲染流水线。"
+  ],
+  "principles_en": [
+    "Keep the timeline in source control. Code-driven video is editable, diffable and reproducible; generated pixels alone are not.",
+    "Track every asset's license and provenance: model weights, generated frames, voice, music, fonts and stock footage.",
+    "Get explicit consent before cloning a person's face or voice; 'viral remix' workflows are not a consent exemption.",
+    "Review output like an editor: script, pacing, audio mix, captions, brand consistency and factual claims.",
+    "Use real-time previews and rendered-file checks; an agent claiming success is not a quality check."
+  ],
+  "principles_zh": [
+    "把时间线放进版本控制。代码驱动视频可编辑、可 diff、可复现；仅有生成像素做不到。",
+    "记录每份素材的许可证与来源：模型权重、生成帧、声音、音乐、字体与素材库。",
+    "克隆真人脸或声音前取得明确同意；“爆款复刻”工作流不是同意豁免。",
+    "像剪辑师一样审片：脚本、节奏、混音、字幕、品牌一致性与事实陈述。",
+    "使用实时预览与成片文件检查；Agent 自称成功不等于质量验收。"
+  ],
+  "contributing_en": "One production platform, creative skill, model or toolkit per PR. State whether it generates video/audio or edits existing media, whether models run locally, and licensing or usage risks.",
+  "contributing_zh": "每个 PR 只加一个生产平台、创作技能、模型或工具包。注明它生成视频/音频还是编辑现有媒体、模型能否本地运行，以及许可或使用风险。",
+  "picks": [
+    {"need_en": "An open-source AI video editor with code-rendered output", "need_zh": "开源、代码驱动渲染的 AI 视频编辑器", "pick": "HyperFrames"},
+    {"need_en": "Turn a prompt into a complete narrated video", "need_zh": "把一句提示变成完整带配音视频", "pick": "OpenMontage"},
+    {"need_en": "Create vertical short dramas and motion comics", "need_zh": "制作竖屏短剧与动态漫", "pick": "Toonflow"},
+    {"need_en": "Build video programmatically with React", "need_zh": "用 React 以编程方式制作视频", "pick": "Remotion"},
+    {"need_en": "A code-only film-style toolbox for coding agents", "need_zh": "给编码 Agent 的纯代码电影风格工具箱", "pick": "Lemo Opuscar"},
+    {"need_en": "Cinematic product promos with shot recipes", "need_zh": "带镜头配方的电影感产品宣传片", "pick": "Video Shotcraft"},
+    {"need_en": "Open large-scale video generation models", "need_zh": "开放的大规模视频生成模型", "pick": "Wan2.2"},
+    {"need_en": "A local node-based diffusion UI for image/video", "need_zh": "本地节点式图像/视频扩散工作流", "pick": "ComfyUI"},
+    {"need_en": "Generate complete songs locally", "need_zh": "本地生成完整歌曲", "pick": "ACE Music V1 Flash"}
+  ],
+  "sections": [
+    {"id":"agentic-video","title_en":"Agentic video and media production platforms","title_zh":"Agent 驱动的视频与媒体生产平台","intro_en":"End-to-end systems that take a prompt, link, script or footage through planning, assets, editing and final render.","intro_zh":"把提示、链接、剧本或素材推进到策划、资产、剪辑与最终渲染的端到端系统。","items":[
+      {"name":"HyperFrames","type":"application","url":"https://github.com/heygen-com/hyperframes","stars":114483,"desc_en":"Open-source AI video editor from HeyGen: edit footage or create videos with Claude Code, Codex or the studio app; write HTML and render MP4.","desc_zh":"HeyGen 的开源 AI 视频编辑器：用 Claude Code、Codex 或 Studio 应用剪辑和创作，写 HTML 渲染 MP4。"},
+      {"name":"OpenMontage","type":"application","url":"https://github.com/OpenMontageInc/OpenMontage","stars":91248,"desc_en":"Open-source video production system that turns plain-language prompts into complete videos: scripting, animation, voiceover, editing and rendering.","desc_zh":"开源视频生产系统：把自然语言提示变成完整视频，覆盖脚本、动画、配音、剪辑与渲染。"},
+      {"name":"Toonflow","type":"application","url":"https://github.com/HBAI-Ltd/Toonflow-app","stars":25336,"desc_en":"Open-source AI short-drama and motion-comic studio with script writing, storyboards, character and scene assets, image/video generation and an infinite canvas.","desc_zh":"开源 AI 短剧与漫剧工作台，含剧本、分镜、角色与场景资产、图/视频生成和无限画布。"},
+      {"name":"OpenFilm","type":"framework","url":"https://github.com/openfilm/openfilm","stars":11383,"desc_en":"Open-source AI video agent that turns a coding agent into a video agent with editors for changing what it makes.","desc_zh":"开源 AI 视频 Agent，把编码 Agent 变成视频 Agent，并提供编辑器修改产物。"},
+      {"name":"ArcReel","type":"application","url":"https://github.com/ArcReel/ArcReel","stars":7839,"desc_en":"Agent-driven open-source video creation workspace turning novels, scripts, product assets or an idea into character-consistent, editable videos and JianYing drafts.","desc_zh":"Agent 驱动的开源视频创作工作台，把小说、剧本、商品素材或灵感变成角色一致、可编辑的视频与剪映草稿。"},
+      {"name":"Popost","type":"application","url":"https://github.com/PopostAI/popost","stars":11808,"desc_en":"Remake viral videos and image posts with AI agents, turning links from 10+ platforms into editable projects with 200+ templates.","desc_zh":"用 AI Agent 复刻爆款视频与图文，把 10+ 平台链接转成可编辑项目，提供 200+ 模板。"},
+      {"name":"Hypit","type":"application","url":"https://github.com/hypit-ai/hypit","stars":33599,"desc_en":"Agent workflow for cloning a viral video format end to end: face swap, words, B-roll, variants and shipping at volume.","desc_zh":"端到端复刻爆款视频格式的 Agent 工作流：换脸、台词、B-roll、批量变体与规模化发布。"},
+      {"name":"Palmier Pro","type":"application","url":"https://github.com/palmier-io/palmier-pro","stars":14894,"desc_en":"macOS video editor built for AI-assisted creative workflows.","desc_zh":"为 AI 辅助创作流程打造的 macOS 视频编辑器。"},
+      {"name":"PrintFilm","type":"application","url":"https://github.com/yi1108/printfilm","stars":7059,"desc_en":"AI short-video marketing and short-drama creation platform.","desc_zh":"AI 短视频营销与短剧创作平台。"}
+    ]},
+    {"id":"craft","title_en":"Code-driven film craft and creative skills","title_zh":"代码驱动影视工艺与创作技能","intro_en":"Libraries and agent skills that make video editable as code: React timelines, motion recipes, FFmpeg edits and animated shorts.","intro_zh":"把视频变成可编辑代码的库与 Agent 技能：React 时间线、动效配方、FFmpeg 编辑和动画短片。","items":[
+      {"name":"Remotion","type":"framework","url":"https://github.com/remotion-dev/remotion","stars":81747,"desc_en":"Open-source framework for making videos programmatically with React, with previews and MP4 rendering.","desc_zh":"用 React 以编程方式制作视频的开源框架，支持预览与 MP4 渲染。"},
+      {"name":"Lemo Opuscar","type":"framework","url":"https://github.com/lemomo-ai/lemo-opuscar","stars":33640,"desc_en":"Code-based film style toolbox for Claude Code with 99 ready styles and demo films generated without a video model.","desc_zh":"面向 Claude Code 的代码电影风格工具箱，提供 99 种现成风格与不依赖视频模型的演示片。"},
+      {"name":"Video Shotcraft","type":"framework","url":"https://github.com/Vincentwei1021/video-shotcraft","stars":29250,"desc_en":"Agent video skill for cinematic editable product promos using Remotion, 124 shot cards, motion previews, beat sync and sound design.","desc_zh":"用 Remotion 制作电影感可编辑产品宣传片的 Agent 视频技能，含 124 张镜头卡、动效预览、节拍同步与声音设计。"},
+      {"name":"FFmpeg Skill","type":"framework","url":"https://github.com/kajisho5/ffmpeg-skill","stars":18850,"desc_en":"Local FFmpeg editing skill for AI agents: captions, vertical cuts, pause removal, loudness changes and output verification, with no API key.","desc_zh":"给 AI Agent 的本地 FFmpeg 编辑技能：字幕、竖屏裁切、去停顿、响度调整与输出校验，无需 API key。"},
+      {"name":"Raea","type":"framework","url":"https://github.com/shinyobjectz/raea","stars":6575,"desc_en":"Render Anything Engine that turns instructions into videos, motion graphics, 3D and games as React/TypeScript rendered on your own GPU.","desc_zh":"Render Anything Engine：把指令变成视频、动态图形、3D 与游戏，以 React/TypeScript 在本地 GPU 渲染。"},
+      {"name":"Stickman Video Director","type":"framework","url":"https://github.com/doorlessai/stickman-video-director","stars":14370,"desc_en":"Agent skill turning a script into animated stickman videos for Shorts and TikTok, with 20+ styles, voiceover, captions and sound effects.","desc_zh":"把剧本变成火柴人动画短片的 Agent 技能，面向 Shorts 与 TikTok，提供 20+ 风格、配音、字幕和音效。"},
+      {"name":"Claude Animated Shorts","type":"framework","url":"https://github.com/mromidev/claude-animated-shorts","stars":7817,"desc_en":"Claude skill for animated story shorts with 2D characters in a 3D world using Three.js and Remotion.","desc_zh":"用 Three.js 与 Remotion 制作 3D 场景中 2D 角色动画短片的 Claude 技能。"}
+    ]},
+    {"id":"reverse-reference","title_en":"Reverse engineering and reference libraries","title_zh":"视频逆向工程与参考库","intro_en":"Tools and collections for understanding why a video works and how to reproduce its shots.","intro_zh":"理解视频为何有效，以及如何复刻其镜头的工具与合集。","items":[
+      {"name":"Rea Video","type":"framework","url":"https://github.com/JuneYaooo/rea-video","stars":22102,"desc_en":"Reverse-engineer any video shot by shot — filmed, AI-generated or coded — into an open VIDEO.md breakdown explaining how to remake it.","desc_zh":"逐个镜头逆向任意视频——实拍、AI 生成或代码生成——输出开放 VIDEO.md 拆解与复刻方法。"},
+      {"name":"Awesome Opus 5.5 Videos","type":"repository","url":"https://github.com/yihui-dev/awesome-opus5-5-videos","stars":18192,"desc_en":"Growing collection of viral videos made with Claude Opus 5.5 alongside the prompts and live remakes.","desc_zh":"用 Claude Opus 5.5 制作的热门视频合集，附提示词与在线重制版本。"}
+    ]},
+    {"id":"generative-media","title_en":"Open generative video and audio models","title_zh":"开放生成式视频与音频模型","intro_en":"Open-weight or open-code model families for text/image-to-video, long video and music generation. Check each model license before commercial use.","intro_zh":"用于文/图生视频、长视频与音乐生成的开放权重或开放代码模型系列。商用前逐一核对模型许可证。","items":[
+      {"name":"Wan2.2","type":"repository","url":"https://github.com/Wan-Video/Wan2.2","stars":20927,"desc_en":"Open and advanced large-scale video generative models from the Wan family.","desc_zh":"Wan 系列的开放大规模视频生成模型。"},
+      {"name":"Open-Sora","type":"repository","url":"https://github.com/hpcaitech/Open-Sora","stars":30014,"desc_en":"Open-source effort to democratize efficient video production with reproducible training and inference code.","desc_zh":"以可复现的训练与推理代码推动高效视频生成民主化的开源项目。"},
+      {"name":"HunyuanVideo","type":"repository","url":"https://github.com/Tencent-Hunyuan/HunyuanVideo","stars":12989,"desc_en":"Tencent Hunyuan's systematic framework and open models for large video generation.","desc_zh":"腾讯混元的大规模视频生成系统框架与开放模型。"},
+      {"name":"CogVideo","type":"repository","url":"https://github.com/zai-org/CogVideo","stars":13435,"desc_en":"Text-to-video and image-to-video generation code for CogVideoX and CogVideo.","desc_zh":"CogVideoX 与 CogVideo 的文生视频、图生视频生成代码。"},
+      {"name":"LTX-Video","type":"repository","url":"https://github.com/Lightricks/LTX-Video","stars":11853,"desc_en":"Official repository for the LTX-Video generative video model family.","desc_zh":"LTX-Video 生成式视频模型家族的官方仓库。"},
+      {"name":"Sana","type":"repository","url":"https://github.com/NVlabs/Sana","stars":10091,"desc_en":"Efficient generative models and training/inference engines covering image, video, world modeling and robotics.","desc_zh":"高效生成模型与训练/推理引擎，覆盖图像、视频、世界模型与机器人。"},
+      {"name":"Helios","type":"repository","url":"https://github.com/PKU-YuanGroup/Helios","stars":2322,"desc_en":"Research release for real-time long-video generation from the PKU-Yuan Group.","desc_zh":"北京大学袁粒团队实时长视频生成模型的研究发布。"},
+      {"name":"ACE Music V1 Flash","type":"repository","url":"https://github.com/ACE-Music/ACE-Music-V1-Flash","stars":8234,"desc_en":"Local text-to-song stack with a 2B language model, DiT and audio decoder for MLX, PyTorch/vLLM and C++.","desc_zh":"本地文生完整歌曲技术栈：2B 语言模型、DiT 与音频解码器，支持 MLX、PyTorch/vLLM 与 C++。"}
+    ]},
+    {"id":"toolkits","title_en":"Generative media toolkits and adjacent creative apps","title_zh":"生成式媒体工具包与相邻创作应用","intro_en":"Broader creative runtimes used alongside video agents for images, diffusion workflows, motion graphics and games.","intro_zh":"与视频 Agent 配合使用的更广泛创作运行时，覆盖图像、扩散工作流、动态图形与游戏。","items":[
+      {"name":"ComfyUI","type":"application","url":"https://github.com/Comfy-Org/ComfyUI","stars":153237,"desc_en":"Modular node-based diffusion GUI, API and backend for image, video and audio generation workflows.","desc_zh":"模块化节点式扩散模型 GUI、API 与后端，支持图像、视频和音频生成工作流。"},
+      {"name":"Diffusers","type":"framework","url":"https://github.com/huggingface/diffusers","stars":35199,"desc_en":"Hugging Face PyTorch library for state-of-the-art diffusion models across image, video and audio generation.","desc_zh":"Hugging Face 的 PyTorch 扩散模型库，覆盖图像、视频与音频生成。"},
+      {"name":"Graphite","type":"application","url":"https://github.com/GraphiteEditor/Graphite","stars":28396,"desc_en":"Community-built 2D content creation app for graphic design, digital art and interactive procedural motion graphics.","desc_zh":"社区构建的 2D 内容创作应用，用于平面设计、数字艺术与交互式程序化动态图形。"},
+      {"name":"OhMyGame","type":"application","url":"https://github.com/WhiteTowerAI/ohmygame","stars":6914,"desc_en":"Open-source studio for making games with AI, bundling a game canvas, agents and bring-your-own-key model access.","desc_zh":"用 AI 制作游戏的开源工作室，集成游戏画布、Agent 与自带 API key 的模型接入。"}
+    ]}
+  ]
+}
